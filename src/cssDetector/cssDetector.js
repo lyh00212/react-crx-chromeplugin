@@ -226,6 +226,7 @@
                 domMap.set(curDoc, dom);
             }
         }
+        // 获取当前元素（this）在应用了所有 CSS 样式（包括继承、层叠、浏览器默认样式等）之后的最终计算样式（computed styles）
         const element = document.defaultView.getComputedStyle(this, null);
         updateCss(element, currentElement);
         e.stopPropagation();

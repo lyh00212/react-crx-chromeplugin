@@ -30,6 +30,14 @@ const menuList: MenuItem[] = [
         shortcutKey: "+Shift+K",
         click: () => noticeToOther("space-detector"),
     },
+    {
+        title: "读取LocalStorage",
+        shortcutKey: "+Shift+L",
+        click: () => {
+            // 导航到LocalStorage读取界面
+            window.location.hash = "#/localStorage";
+        },
+    },
 ];
 const noticeToOther = (method: string) => {
     console.log(method);

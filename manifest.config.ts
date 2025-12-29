@@ -23,6 +23,7 @@ export default defineManifest({
         "sidePanel",
         "activeTab",
         "tabs",
+        "windows",
         "alarms",
         "commands",
         "storage",

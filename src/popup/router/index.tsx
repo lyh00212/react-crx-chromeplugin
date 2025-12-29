@@ -3,6 +3,7 @@ import Login from "../components/Login";
 import Register from "../components/Register";
 import MainLayout from "../components/MainLayout";
 import MenuList from "../components/MenuList";
+import LocalStorageReader from "../components/LocalStorageReader";
 
 const router = createHashRouter([
     {
@@ -21,6 +22,10 @@ const router = createHashRouter([
             {
                 path: "login",
                 element: <Login />,
+            },
+            {
+                path: "localStorage",
+                element: <LocalStorageReader />,
             },
             {
                 path: "register",
